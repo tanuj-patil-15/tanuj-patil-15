@@ -4,8 +4,8 @@
 <!-- LEETCODE_STATS_START -->
 | Stat | Count |
 | :--- | :--- |
-| 🟢 **Easy** | 189 |
-| 🟡 **Medium** | 235 |
+| 🟢 **Easy** | 188 |
+| 🟡 **Medium** | 236 |
 | 🔴 **Hard** | 60 |
 | 🔥 **Total Solved** | **484** |
 | ⚡ **Current Streak** | 0 |
@@ -14,4 +14,4 @@
 ![LeetCode Stats](https://leetcard.jacoblin.cool/tanujp15?theme=dark&font=Recursive&ext=heatmap)
 
 ---
-*Last updated: 2026-12-01 15:16*
+*Last updated: 2026-12-02 20:57*
